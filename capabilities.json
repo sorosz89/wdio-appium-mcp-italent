@@ -1,0 +1,8 @@
+{
+    "ios": {
+      "appium:app": "/Users/Sandor_Orosz/Repositories/appium-mcp-example/Mobitru.ipa",
+      "appium:deviceName": "iPhone 17 Pro",
+      "appium:platformVersion": "26.2",
+      "appium:automationName": "XCUITest"
+    }
+  }
